@@ -1,0 +1,6 @@
+*** Reign.com Checkout Changelog ***
+
+2026-11-13 - version 1.0.0
+* Added - First public release.
+* Changed - Stored Reign keys are sealed with the plugin's own random site key, or REIGN_CHECKOUT_SECRET, instead of WordPress's salts. Sites connected on 0.2.x reconnect once.
+* Changed - A quote is never priced as an administrator or shop manager.

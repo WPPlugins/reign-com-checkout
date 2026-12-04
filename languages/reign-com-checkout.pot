@@ -1,0 +1,1173 @@
+# Copyright (C) 2026 Reign
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Reign.com Checkout 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reign-com-checkout\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T16:58:34+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: reign-com-checkout\n"
+
+#. Plugin Name of the plugin
+#: reign-checkout-for-woocommerce.php
+#: includes/admin/class-reign-admin-page.php:92
+#: includes/admin/class-reign-admin-page.php:93
+#: includes/admin/class-reign-admin-page.php:366
+#: includes/admin/class-reign-dashboard-widget.php:45
+msgid "Reign.com Checkout"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: reign-checkout-for-woocommerce.php
+msgid "https://reign.com/woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: reign-checkout-for-woocommerce.php
+msgid "Checks out WooCommerce carts on Reign's hosted checkout and falls back to the WooCommerce checkout on any error."
+msgstr ""
+
+#. Author of the plugin
+#: reign-checkout-for-woocommerce.php
+msgid "Reign"
+msgstr ""
+
+#. Author URI of the plugin
+#: reign-checkout-for-woocommerce.php
+msgid "https://reign.com"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:204
+msgid "Check-up"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:205
+msgid "Connect"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:206
+msgid "Make it yours"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:207
+msgid "Test drive"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:208
+#: includes/admin/class-reign-stop-live.php:172
+msgid "Go live"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:209
+msgid "Scoreboard"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:287
+msgid "Set up"
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:308
+msgid "Run the check-up"
+msgstr ""
+
+#. translators: %s: a link that reads "Run the check-up".
+#: includes/admin/class-reign-admin-page.php:310
+#, php-format
+msgid "Reign.com Checkout is installed. %s to start."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:356
+msgid "You are not allowed to use Reign.com Checkout here."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:377
+msgid "Reign.com Checkout isn't taking payments yet. Shoppers check out on your WooCommerce checkout until you go live."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:405
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:406
+msgid "Connect to Reign first, then turn Reign.com Checkout on."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:407
+msgid "The old Shopify bridge plugin is active. Deactivate it, then turn Reign.com Checkout on."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:408
+msgid "Disconnect from Reign before you change the environment."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:409
+msgid "That choice is not valid. Pick one of the options and save again."
+msgstr ""
+
+#: includes/admin/class-reign-admin-page.php:468
+msgid "This step is not ready yet."
+msgstr ""
+
+#. translators: %d: the readiness score, a whole number from 0 to 100.
+#: includes/admin/class-reign-admin-ui.php:42
+#, php-format
+msgid "Readiness score: %d out of 100"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:129
+msgid "Earned"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:130
+msgid "Not earned yet"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:146
+#: includes/admin/class-reign-stop-score.php:40
+msgid "Badges"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:182
+msgid "Setup steps"
+msgstr ""
+
+#. translators: Hidden accessibility text.
+#: includes/admin/class-reign-admin-ui.php:235
+#: includes/admin/class-reign-stop-connect.php:136
+msgid "(opens in a new tab)"
+msgstr ""
+
+#. translators: %s: the names of the badges just earned, separated by commas.
+#: includes/admin/class-reign-admin-ui.php:298
+#, php-format
+msgid "New badge: %s"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:324
+msgid "Done"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:326
+msgid "Not done yet"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:328
+msgid "Not open yet"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:370
+msgid "Pass"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:371
+msgid "Heads-up"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:372
+msgid "Fix"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:373
+msgid "Waiting"
+msgstr ""
+
+#: includes/admin/class-reign-admin-ui.php:374
+msgid "Info"
+msgstr ""
+
+#. translators: %d: a number of seconds.
+#: includes/admin/class-reign-badges.php:397
+#, php-format
+msgid "%d s"
+msgstr ""
+
+#. translators: 1: a number of minutes, 2: a number of seconds.
+#: includes/admin/class-reign-badges.php:402
+#, php-format
+msgid "%1$d min %2$d s"
+msgstr ""
+
+#. translators: 1: a number of hours, 2: a number of minutes.
+#: includes/admin/class-reign-badges.php:407
+#, php-format
+msgid "%1$d h %2$d min"
+msgstr ""
+
+#. translators: %d: a number of days.
+#: includes/admin/class-reign-badges.php:413
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: how long it took, for example "4 min 12 s".
+#: includes/admin/class-reign-badges.php:428
+#, php-format
+msgid "You went live in %s"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:459
+msgid "Plugged in"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:460
+msgid "Looks like you"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:461
+msgid "Test pilot"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:462
+msgid "Live"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:463
+msgid "First sale"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:464
+msgid "10 orders"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:465
+msgid "100 orders"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:466
+msgid "1,000 orders"
+msgstr ""
+
+#: includes/admin/class-reign-badges.php:467
+msgid "7-day clean streak"
+msgstr ""
+
+#: includes/admin/class-reign-checkup-runner.php:182
+msgid "You are not allowed to run the Reign.com Checkout check-up."
+msgstr ""
+
+#. translators: %d: the readiness score, a whole number from 0 to 100.
+#: includes/admin/class-reign-checkup-runner.php:198
+#, php-format
+msgid "Check-up done: %d out of 100."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:104
+msgid "Site served over HTTPS"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:118
+#: includes/admin/class-reign-connect-key.php:88
+#: includes/admin/class-reign-stop-connect.php:252
+msgid "Turn on HTTPS for your site and set its WordPress address to https, then press Run check-up again."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:134
+msgid "WooCommerce, WordPress and PHP versions"
+msgstr ""
+
+#. translators: 1: WooCommerce, WordPress or PHP, whichever is too old. 2: the oldest version of it that Reign.com Checkout works with.
+#: includes/admin/class-reign-checkup.php:151
+#, php-format
+msgid "Update %1$s to %2$s or newer, then press Run check-up again."
+msgstr ""
+
+#. translators: 1: the WooCommerce version this store runs. 2: the newest WooCommerce version this plugin is tested with.
+#: includes/admin/class-reign-checkup.php:171
+#, php-format
+msgid "WooCommerce %1$s is newer than the %2$s this plugin was tested with. It should work. Update Reign.com Checkout when a new version is offered."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:194
+msgid "REST API reachable"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:209
+msgid "Your site redirects its REST API address. Reign calls that address directly and does not follow a redirect, so remove the redirect, then press Run check-up again."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:219
+msgid "WordPress could not reach its own REST API. Check that your site is public and its REST API is on, then press Run check-up again."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:233
+msgid "This site can reach Reign"
+msgstr ""
+
+#. translators: %s: the host name of the Reign API.
+#: includes/admin/class-reign-checkup.php:247
+#, php-format
+msgid "This site could not reach Reign. Ask your host to allow outbound HTTPS to %s, then press Run check-up again."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:264
+msgid "Reign can reach this site"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:273
+msgid "Reign checks this when you press Connect."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:287
+msgid "On your store's WooCommerce card in Reign, press Test connection to prove Reign can reach this site."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:300
+msgid "No older Reign plugin running"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:312
+msgid "Deactivate the old Shopify bridge plugin or the old Reign demo plugin, then press Run check-up again. Run one Reign path per store, never two."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:327
+msgid "Store currency matches Reign"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:337
+msgid "Reign reads your store's currency when you connect."
+msgstr ""
+
+#. translators: 1: the currency code the shop sells in. 2: the number of decimals the shop uses. 3: the currency code Reign holds for the store.
+#: includes/admin/class-reign-checkup.php:356
+#, php-format
+msgid "Your shop sells in %1$s with %2$d decimals. Reign.com Checkout takes %3$s with 2 decimals. Change the currency in WooCommerce settings, then press Run check-up again."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:374
+msgid "Secrets key outside the database"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:386
+msgid "The key that seals your Reign keys is stored in the database, so they are only as safe as the database. Define REIGN_CHECKOUT_SECRET in wp-config.php to keep it out. If you are already connected, press Reconnect afterwards."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:400
+msgid "Products have SKUs and images"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:410
+msgid "Add a published product so you can test drive your checkout."
+msgstr ""
+
+#. translators: 1: the percent of products that have a SKU. 2: the percent of products that have an image.
+#: includes/admin/class-reign-checkup.php:429
+#, php-format
+msgid "%1$d%% of your products have SKUs and %2$d%% have images. Checkout shows both, so fill in the rest when you can."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:445
+msgid "Shipping zones"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:454
+msgid "You sell physical products but have no shipping zones. Add one under WooCommerce, Settings, Shipping."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:471
+msgid "No other checkout takeover"
+msgstr ""
+
+#. translators: %s: the folder name of the plugin that also changes the checkout.
+#: includes/admin/class-reign-checkup.php:486
+#, php-format
+msgid "%s also changes the checkout. Turn it off on checkout pages, or shoppers may see two checkouts."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:503
+msgid "Page cache skips cart and checkout"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:515
+msgid "A page cache is active. Check that it skips your cart and checkout pages."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:533
+msgid "WP-Cron runs"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:544
+msgid "WP-Cron looks stalled, and Reign.com Checkout uses it to finish orders when a shopper never returns. Ask your host to run wp-cron.php every 5 minutes."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:560
+msgid "One-click connect link"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:577
+#: includes/admin/class-reign-connect.php:190
+#: includes/admin/class-reign-stop-connect.php:100
+msgid "One-click connect needs https, no port number, and wp-admin under your site address. Use Connect with a key instead."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:590
+msgid "Order storage"
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:593
+msgid "High-performance order storage is on. Both order stores are supported."
+msgstr ""
+
+#: includes/admin/class-reign-checkup.php:595
+msgid "WordPress posts order storage is on. Both order stores are supported."
+msgstr ""
+
+#: includes/admin/class-reign-connect-key.php:97
+msgid "Fix what the check-up lists first, then connect."
+msgstr ""
+
+#: includes/admin/class-reign-connect-key.php:127
+msgid "Connected to Reign with your key. On your store's WooCommerce card in Reign, press Test connection to prove Reign can reach this site."
+msgstr ""
+
+#: includes/admin/class-reign-connect-key.php:154
+msgid "Disconnected here. Checkout is back on WooCommerce. To revoke the key at once, press Disconnect on your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connect-key.php:166
+#: includes/admin/class-reign-connect.php:171
+#: includes/admin/class-reign-connect.php:271
+#: includes/admin/class-reign-connect.php:457
+#: includes/admin/class-reign-connect.php:498
+msgid "You are not allowed to connect this site."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:180
+msgid "Run the check-up and fix what it lists, then press Connect to Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:185
+msgid "Sandbox connects with a key. Use Connect with a key instead."
+msgstr ""
+
+#. translators: %s: the store's name in Reign.
+#: includes/admin/class-reign-connect.php:355
+#, php-format
+msgid "Connected to Reign as %s."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:383
+msgid "This site could not keep the connection safely. Use Connect with a key instead."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:470
+msgid "The store to confirm changed. Check the store shown and confirm again."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:477
+#: includes/admin/class-reign-connect.php:484
+msgid "This connect expired. Press Connect to Reign again."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:505
+msgid "Not connected, and nothing was saved. Press Connect to Reign and approve your own store."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:528
+#: includes/admin/class-reign-connect.php:626
+msgid "This link was already used. Press Connect again."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:588
+msgid "Reign could not be reached. Press Connect again in a minute."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:600
+#: includes/admin/class-reign-connect.php:632
+#: includes/admin/class-reign-connection.php:236
+msgid "Reign could not finish connecting. Press Connect again."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:608
+msgid "This store is set up for another site."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:629
+msgid "Too many tries. Wait a minute, then press Connect again."
+msgstr ""
+
+#: includes/admin/class-reign-connect.php:635
+msgid "Reign refused this connection. Press Connect again, or use Connect with a key instead."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:227
+msgid "Reign sent a connection this site cannot use. Press Connect again, and if this keeps happening, contact Reign support."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:230
+msgid "Reign did not accept the new key. Press Connect again."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:233
+msgid "This site could not save the connection. Press Connect again."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:241
+msgid "That connection key does not look right. Copy it again from your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:244
+msgid "That key is for the other environment. Paste a key made for the environment this step shows, from your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:247
+msgid "That callback secret does not look right. Copy it again from your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:250
+msgid "That order updates secret does not look right. Copy it again from your store's WooCommerce card in Reign, or leave it empty."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:253
+msgid "That checkout host does not look right. Copy it again from your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:256
+msgid "Reign did not accept this key. Copy the whole connection key again, then press Connect with this key."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:259
+msgid "That key is not a checkout key. Create a connection key on your store's WooCommerce card in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:262
+msgid "This site could not save the connection. Press Connect with this key again."
+msgstr ""
+
+#: includes/admin/class-reign-connection.php:265
+msgid "Reign could not finish connecting. Press Connect with this key again."
+msgstr ""
+
+#: includes/admin/class-reign-dashboard-widget.php:67
+msgid "Finish setting up Reign.com Checkout to see your scoreboard here."
+msgstr ""
+
+#: includes/admin/class-reign-dashboard-widget.php:68
+msgid "Open setup"
+msgstr ""
+
+#: includes/admin/class-reign-dashboard-widget.php:75
+msgid "Open the full scoreboard"
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:332
+msgid "Add a published product with a price, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:339
+msgid "Reconnect to Reign on the Connect step, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:343
+msgid "Reign could not find this store's connection. Press Reconnect on the Connect step, or ask Reign support."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:346
+msgid "This store must take cards through Spreedly before it can go live. Ask Reign support to move it, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:349
+msgid "Your Reign store has no processor that can take this charge yet. Finish payments setup in Reign, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:352
+msgid "Finish your store setup in Reign first: it has no default billing type yet."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:355
+msgid "This store blocks direct sales, so it cannot take checkouts. Allow direct sales in Reign, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:358
+msgid "Your Reign store is not accepting payments yet. Finish setup in Reign, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:361
+msgid "Reign's Domain URL for this store does not match this site. Fix the store's Domain URL in Reign, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:364
+msgid "Reign answered with a different checkout host. Press Reconnect on the Connect step, then try again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:367
+msgid "Reign.com Checkout takes USD only for now. Change the store currency in WooCommerce settings, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:371
+msgid "This product's price is over Reign's limit. Pick another product."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:374
+msgid "Too many tries. Wait a minute, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:382
+msgid "Reign's answer could not be read. Press this button again in a minute, or ask Reign support if it keeps happening."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:385
+msgid "Reign answered with a session that is not a preview, so it was not used. Ask Reign support before you go live."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:388
+msgid "WooCommerce could not save a test order, so nothing was sent to Reign. Press this button again. If it keeps happening, open WooCommerce > Status > Logs and look for reign-checkout."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:391
+msgid "The totals WooCommerce worked out for this product do not add up, so nothing was sent to Reign. Check the product's price and your tax settings, or pick another product."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:394
+msgid "Something on your store adds a fee below zero, which Reign.com Checkout cannot send, so nothing was sent to Reign. Turn off what adds that fee, then press this button again."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:399
+msgid "Reign.com Checkout stopped before sending anything to Reign. Press this button again, and if it keeps happening, ask Reign support."
+msgstr ""
+
+#. translators: %s: the code Reign refused the preview with, such as STORE_SUSPENDED.
+#: includes/admin/class-reign-preview.php:408
+#, php-format
+msgid "Reign refused this (%s). Press this button again, or ask Reign support with that code."
+msgstr ""
+
+#: includes/admin/class-reign-preview.php:489
+msgid "Reign did not answer. Press this button again in a minute."
+msgstr ""
+
+#. translators: 1: the company that runs Reign, 2: the address of Reign's privacy policy.
+#: includes/admin/class-reign-privacy.php:62
+#, php-format
+msgid "When a shopper checks out with Reign.com Checkout, this store sends Reign, a service of %1$s, the cart (products, quantities, prices, discounts, shipping, tax and totals), the order ID and the details the shopper has entered: email, name, phone and address. Reign uses them to run the hosted checkout and take the payment. Card details are entered on Reign's checkout and never reach this site. Reign's privacy policy: %2$s"
+msgstr ""
+
+#. translators: 1: the cookie's name, 2: how many days the cookie lasts.
+#: includes/admin/class-reign-privacy.php:69
+#, php-format
+msgid "If the store is running a checkout test (proof mode), it sets a cookie named %1$s for %2$d days, so a returning shopper sees the same checkout."
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:195
+msgid "Today's Reign orders"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:199
+msgid "Today's Reign revenue"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:203
+msgid "Sales kept"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:207
+msgid "Last sync"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:214
+msgid "Sales kept counts shoppers who stayed on your own checkout when Reign could not take them."
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:236
+msgid "Proof mode"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:238
+msgid "Reign checkout"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:239
+msgid "Your WooCommerce checkout"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:242
+msgid "Started checkouts"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:247
+msgid "Completed checkouts"
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:252
+msgid "Conversion"
+msgstr ""
+
+#. translators: %d: the number of started checkouts each side needs before a result is called.
+#: includes/admin/class-reign-scoreboard.php:298
+#, php-format
+msgid "Too early to call: each side needs %d started checkouts."
+msgstr ""
+
+#. translators: %s: the lead in percentage points, for example 5.0.
+#: includes/admin/class-reign-scoreboard.php:305
+#, php-format
+msgid "Reign checkout is ahead by %s points."
+msgstr ""
+
+#. translators: %s: the lead in percentage points, for example 5.0.
+#: includes/admin/class-reign-scoreboard.php:310
+#, php-format
+msgid "Your WooCommerce checkout is ahead by %s points."
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:313
+msgid "Both checkouts convert the same."
+msgstr ""
+
+#: includes/admin/class-reign-scoreboard.php:324
+msgid "Not yet"
+msgstr ""
+
+#. translators: %s: how long ago, for example "10 minutes".
+#: includes/admin/class-reign-scoreboard.php:328
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:62
+msgid "Your store reads ready. Next, open your real checkout."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:75
+#: includes/admin/class-reign-stop-live.php:141
+#: includes/admin/class-reign-stop-preview.php:105
+#: includes/admin/class-reign-stop-score.php:26
+msgid "Connect to Reign first."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:76
+#: includes/admin/class-reign-stop-live.php:142
+#: includes/admin/class-reign-stop-preview.php:106
+#: includes/admin/class-reign-stop-score.php:27
+msgid "Go to Connect"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:87
+msgid "Your store"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:93
+msgid "Your Reign checkout"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:98
+msgid "Pay"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:100
+msgid "This is a sketch. Test drive opens your real checkout."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:107
+msgid "Your logo, colors and store name went to Reign when you connected."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:108
+msgid "With a key, Reign did not receive your logo and colors. Press Reconnect on the Connect step to send them, or set them in Reign."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:112
+msgid "Check my store"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:115
+msgid "Your store reads ready."
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:116
+msgid "Continue to Test drive"
+msgstr ""
+
+#. translators: %s: the store name.
+#: includes/admin/class-reign-stop-brand.php:139
+#, php-format
+msgid "%s logo"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:155
+msgid "Primary color"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:156
+msgid "Accent color"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:157
+msgid "Background color"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:158
+msgid "Text color"
+msgstr ""
+
+#: includes/admin/class-reign-stop-brand.php:227
+msgid "You are not allowed to check this store."
+msgstr ""
+
+#: includes/admin/class-reign-stop-checkup.php:30
+msgid "The check-up scores how ready this store is for Reign.com Checkout and lists anything to fix. It tests this site and asks Reign whether your server can reach it, and nothing is sent until you run it."
+msgstr ""
+
+#: includes/admin/class-reign-stop-checkup.php:35
+msgid "Run check-up"
+msgstr ""
+
+#: includes/admin/class-reign-stop-checkup.php:46
+msgid "Run check-up again"
+msgstr ""
+
+#: includes/admin/class-reign-stop-checkup.php:52
+msgid "Continue to Connect"
+msgstr ""
+
+#: includes/admin/class-reign-stop-checkup.php:99
+msgid "Every blocking check passes. You can connect."
+msgstr ""
+
+#. translators: %d: the number of checks that block Connect until they are fixed.
+#: includes/admin/class-reign-stop-checkup.php:111
+#, php-format
+msgid "%d check needs a fix before you can connect."
+msgid_plural "%d checks need a fix before you can connect."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-reign-stop-connect.php:82
+msgid "Reconnect to Reign. Your stored keys can no longer be read, usually because REIGN_CHECKOUT_SECRET or the plugin's site key changed. Checkout stays on WooCommerce until you reconnect."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:95
+msgid "Sandbox connects with a key. Create one on your store's WooCommerce card in the Reign sandbox."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:97
+msgid "Finish the check-up first."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:98
+msgid "Go to the check-up"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:105
+msgid "Connect to Reign"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:108
+msgid "A Reign tab opens. Approve there, then come back: this page updates by itself."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:109
+#: includes/admin/class-reign-stop-preview.php:130
+msgid "Refresh this page"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:116
+#: includes/admin/class-reign-stop-connect.php:358
+msgid "Disconnect"
+msgstr ""
+
+#. translators: 1: a link that reads "Terms of Service", 2: a link that reads "Privacy Policy".
+#: includes/admin/class-reign-stop-connect.php:142
+#, php-format
+msgid "Your Reign account follows Reign's %1$s and %2$s."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:143
+msgid "Terms of Service"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:144
+msgid "Privacy Policy"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:156
+msgid "(no name)"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:157
+msgid "live"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:157
+msgid "sandbox"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:159
+msgid "Check the Reign store before you connect. Orders paid on Reign.com Checkout are paid to this store."
+msgstr ""
+
+#. translators: 1: the store's name in Reign, 2: its store code, 3: live or sandbox.
+#: includes/admin/class-reign-stop-connect.php:163
+#, php-format
+msgid "Reign approved this site for the store %1$s (store code %2$s, %3$s)."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:169
+msgid "If this is not your store, or you did not just approve it yourself, press Cancel. Nothing is saved until you confirm."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:173
+msgid "Connect to this store"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:179
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:196
+msgid "Reconnect to Reign. The last connect did not finish, and any key this site holds may no longer work. Checkout may stay on WooCommerce until you reconnect."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:211
+#: includes/admin/class-reign-stop-connect.php:320
+msgid "Production"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:212
+#: includes/admin/class-reign-stop-connect.php:319
+msgid "Sandbox"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:215
+#: includes/admin/class-reign-stop-connect.php:330
+msgid "Environment"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:226
+msgid "Save environment"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:256
+msgid "Fix what the check-up lists first, then you can connect with a key."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:262
+msgid "Connect with a key instead"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:263
+msgid "On your store's WooCommerce card in Reign, press Create a connection key and enter these two addresses:"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:264
+msgid "Site address"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:265
+msgid "REST address"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:266
+msgid "Reign shows the key once, so paste its values here now."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:272
+msgid "Connection key"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:273
+msgid "Callback secret"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:274
+msgid "Order updates secret (if shown)"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:275
+#: includes/admin/class-reign-stop-connect.php:332
+msgid "Checkout host"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:276
+msgid "Connect with this key"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:329
+msgid "Reign store"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:331
+msgid "Key ending in"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:338
+msgid "Order updates are off, so refunds wait for the next read. After Reign turns them on for your account, press Reconnect."
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:345
+msgid "Reconnect"
+msgstr ""
+
+#: includes/admin/class-reign-stop-connect.php:362
+msgid "Continue to Make it yours"
+msgstr ""
+
+#. translators: 1: the currency the shop sells in, 2: the currency Reign takes for this store.
+#: includes/admin/class-reign-stop-live.php:72
+#, php-format
+msgid "Your shop sells in %1$s. Reign.com Checkout takes %2$s with 2 decimals. Change the currency in WooCommerce settings, then press Go live again."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:89
+#: includes/class-reign-settings.php:194
+msgid "You are not allowed to change Reign.com Checkout settings."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:103
+msgid "Pick who sees Reign checkout, then press Go live."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:168
+msgid "Choose who sees Reign checkout. Anyone else stays on your WooCommerce checkout, and every failure falls back to it."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:185
+msgid "Reign checkout is live for everyone."
+msgstr ""
+
+#. translators: %d: the share of shoppers who see Reign checkout, in percent.
+#: includes/admin/class-reign-stop-live.php:188
+#, php-format
+msgid "Proof mode is on: %d%% of shoppers see Reign checkout."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:198
+msgid "Update"
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:201
+msgid "A shopper already assigned stays on their side for up to 30 days."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:209
+msgid "Pause Reign checkout"
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:217
+msgid "Reign checkout is switched on but not running. Run the check-up to see why."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:237
+msgid "See your scoreboard"
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:241
+msgid "Waiting for your first shopper. This stop lights up when your first live checkout starts."
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:256
+msgid "Everyone"
+msgstr ""
+
+#. translators: A choice of who sees the checkout. The percent sign is a plain character.
+#: includes/admin/class-reign-stop-live.php:258
+msgid "50% of shoppers"
+msgstr ""
+
+#. translators: A choice of who sees the checkout. The percent sign is a plain character.
+#: includes/admin/class-reign-stop-live.php:260
+msgid "Start with 10%"
+msgstr ""
+
+#: includes/admin/class-reign-stop-live.php:263
+msgid "Who sees Reign checkout?"
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:41
+msgid "You are not allowed to preview this checkout."
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:94
+msgid "You opened your checkout. Your Test pilot badge is lit."
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:116
+msgid "Open your real checkout with one of your products. The pay step reads \"Preview: payments are off\", and no card can be entered."
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:120
+msgid "Open my checkout"
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:129
+msgid "Waiting for your checkout to open. This page updates when you come back."
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:134
+msgid "You have seen your checkout."
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:135
+msgid "Continue to Go live"
+msgstr ""
+
+#: includes/admin/class-reign-stop-preview.php:148
+msgid "Product"
+msgstr ""
+
+#. translators: %d: the number of orders that are stuck.
+#: includes/admin/class-reign-stop-score.php:68
+#, php-format
+msgid "%d order is stuck. Open it in WooCommerce: a note on it says what to do, or, if none does, the next automatic check tries it again while it is a draft or pending payment."
+msgid_plural "%d orders are stuck. Open them in WooCommerce: a note on each says what to do, or, if none does, the next automatic check tries that order again while it is a draft or pending payment."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: the number of orders held because the totals differ.
+#: includes/admin/class-reign-stop-score.php:97
+#, php-format
+msgid "%d order was held because Reign's total differs from WooCommerce's. Check it before you ship."
+msgid_plural "%d orders were held because Reign's total differs from WooCommerce's. Check them before you ship."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-reign-back.php:274
+msgid "Your cart was updated to match your Reign checkout."
+msgstr ""
+
+#: includes/class-reign-gateway.php:96
+msgid "Sends shoppers to Reign's hosted checkout to pay. Set it up under WooCommerce > Reign.com Checkout."
+msgstr ""
+
+#: includes/class-reign-gateway.php:136
+msgid "Reign.com Checkout takes payment on its hosted checkout, not here."
+msgstr ""
+
+#: includes/class-reign-payment-hold.php:181
+msgid "Your payment is being confirmed. Please wait a minute, then try again."
+msgstr ""
+
+#. translators: %s: the oldest WooCommerce version the plugin supports, for example 9.2.
+#: includes/class-reign-plugin.php:80
+#, php-format
+msgid "Reign.com Checkout needs WooCommerce %s or newer, and WooCommerce is not active."
+msgstr ""
+
+#. translators: 1: the oldest WooCommerce version the plugin supports, for example 9.2. 2: the WooCommerce version this site runs.
+#: includes/class-reign-plugin.php:87
+#, php-format
+msgid "Reign.com Checkout needs WooCommerce %1$s or newer. This site runs WooCommerce %2$s."
+msgstr ""
+
+#: includes/class-reign-plugin.php:109
+msgid "Plugin could not be activated"
+msgstr ""
+
+#: includes/class-reign-return.php:73
+msgid "Your Reign checkout ended before payment. Your cart is still here."
+msgstr ""
+
+#: includes/class-reign-unclosed-session.php:478
+msgid "This cart is already paid on your Reign checkout. Check your email for the order confirmation."
+msgstr ""
+
+#: includes/class-reign-unclosed-session.php:486
+msgid "We could not confirm that your Reign checkout is closed, so this order was not placed and you were not charged. Please wait a minute, then try again."
+msgstr ""

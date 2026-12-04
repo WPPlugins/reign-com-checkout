@@ -1,0 +1,463 @@
+/*
+ * Reign.com Checkout admin screens.
+ *
+ * Plain CSS that WordPress serves as written. It loads nothing from outside the plugin, and every
+ * rule starts from a reign- class, so it cannot reach another plugin's screen. The markup it styles
+ * comes from includes/admin/class-reign-admin-ui.php.
+ *
+ * The text colors are Reign's portal colors, darkened until they read at 4.5 to 1 on their soft
+ * backgrounds.
+ */
+
+.reign-admin,
+.reign-stats,
+.reign-badges {
+	--reign-accent: #6b28f6;
+	--reign-accent-soft: #efe8ff;
+	--reign-success: #0b6e46;
+	--reign-success-soft: #e3f6ee;
+	--reign-amber: #7a4d00;
+	--reign-amber-soft: #fdf1dc;
+	--reign-danger: #b3261e;
+	--reign-danger-soft: #fdeaea;
+	--reign-muted: #50505a;
+	--reign-line: #d6d6db;
+	--reign-track: #e4e4e7;
+}
+
+.reign-panel {
+	box-sizing: border-box;
+	max-width: 880px;
+	margin-top: 16px;
+	padding: 20px;
+	border: 1px solid var(--reign-line);
+	border-radius: 6px;
+	background: #fff;
+}
+
+/* The track of setup stops. */
+
+.reign-stops ol {
+	display: flex;
+	gap: 8px;
+	margin: 16px 0;
+	padding: 0;
+	list-style: none;
+}
+
+.reign-stop {
+	flex: 1;
+	text-align: center;
+}
+
+.reign-stop a,
+.reign-stop__body {
+	display: block;
+	color: var(--reign-muted);
+	text-decoration: none;
+}
+
+.reign-stop__number {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 28px;
+	height: 28px;
+	margin-right: 8px;
+	border: 2px solid var(--reign-line);
+	border-radius: 50%;
+	background: #fff;
+	vertical-align: middle;
+}
+
+.reign-stop__title {
+	vertical-align: middle;
+}
+
+.reign-stop--lit .reign-stop__number {
+	border-color: var(--reign-accent);
+	background: var(--reign-accent);
+	color: #fff;
+}
+
+.reign-stop--current .reign-stop__number {
+	border: 2px solid var(--reign-accent);
+	box-shadow: 0 0 0 4px var(--reign-accent-soft);
+}
+
+.reign-stop--current .reign-stop__title {
+	color: var(--reign-accent);
+	font-weight: 700;
+}
+
+.reign-stop--locked {
+	opacity: 0.65;
+}
+
+.reign-stop a:focus-visible,
+.reign-inline-form button:focus-visible {
+	outline: 2px solid var(--reign-accent);
+	outline-offset: 2px;
+}
+
+@media (max-width: 782px) {
+	.reign-stops ol {
+		flex-direction: column;
+	}
+
+	.reign-stop {
+		text-align: left;
+	}
+}
+
+/* The readiness ring. The arc starts at the top; the markup turns it. */
+
+.reign-ring {
+	position: relative;
+	display: inline-grid;
+	place-items: center;
+	width: 120px;
+	height: 120px;
+}
+
+.reign-ring svg {
+	width: 100%;
+	height: 100%;
+}
+
+.reign-ring__track {
+	fill: none;
+	stroke: var(--reign-track);
+}
+
+.reign-ring__arc {
+	fill: none;
+	stroke: var(--reign-accent);
+	stroke-linecap: round;
+	animation: reign-fade 400ms ease-out 1;
+}
+
+.reign-ring__center {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	line-height: 1;
+	text-align: center;
+	white-space: nowrap;
+	transform: translate(-50%, -50%);
+}
+
+.reign-ring__value {
+	font-size: 28px;
+	font-weight: 700;
+}
+
+.reign-ring__max {
+	color: var(--reign-muted);
+	font-size: 13px;
+}
+
+/* The check-up list. */
+
+.reign-checks {
+	padding: 0;
+	list-style: none;
+}
+
+.reign-check {
+	margin-bottom: 8px;
+	padding: 10px 12px;
+	border: 1px solid var(--reign-line);
+	border-radius: 4px;
+}
+
+.reign-check__mark {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-right: 8px;
+	border-radius: 50%;
+	vertical-align: middle;
+}
+
+.reign-check--pass .reign-check__mark {
+	background: var(--reign-success);
+}
+
+.reign-check--heads_up .reign-check__mark {
+	background: var(--reign-amber);
+}
+
+.reign-check--fix .reign-check__mark {
+	background: var(--reign-danger);
+}
+
+.reign-check--waiting .reign-check__mark,
+.reign-check--info .reign-check__mark {
+	background: var(--reign-muted);
+}
+
+.reign-check__label {
+	font-weight: 600;
+}
+
+.reign-check__fix {
+	margin: 6px 0 0;
+	color: var(--reign-muted);
+}
+
+.reign-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.reign-pill--pass {
+	background: var(--reign-success-soft);
+	color: var(--reign-success);
+}
+
+.reign-pill--heads_up {
+	background: var(--reign-amber-soft);
+	color: var(--reign-amber);
+}
+
+.reign-pill--fix {
+	background: var(--reign-danger-soft);
+	color: var(--reign-danger);
+}
+
+.reign-pill--waiting,
+.reign-pill--info {
+	background: var(--reign-track);
+	color: var(--reign-muted);
+}
+
+/* Badges. The check mark is drawn here, so the markup holds no text for it. */
+
+.reign-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.reign-badge {
+	width: 92px;
+	font-size: 12px;
+	text-align: center;
+}
+
+.reign-badge__mark {
+	display: block;
+	box-sizing: border-box;
+	width: 44px;
+	height: 44px;
+	margin: 0 auto 6px;
+	border: 2px solid var(--reign-line);
+	border-radius: 50%;
+}
+
+.reign-badge--earned .reign-badge__mark {
+	border-color: var(--reign-accent);
+	background: var(--reign-accent);
+}
+
+.reign-badge--earned .reign-badge__mark::after {
+	content: "\2713";
+	display: block;
+	color: #fff;
+	font-size: 22px;
+	line-height: 40px;
+	text-align: center;
+}
+
+.reign-badge--locked {
+	color: var(--reign-muted);
+}
+
+.reign-badge--locked .reign-badge__mark {
+	border-style: dashed;
+	border-color: var(--reign-line);
+	background: transparent;
+}
+
+/* Figures. */
+
+.reign-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px;
+	margin: 0;
+}
+
+.reign-stat dt {
+	color: var(--reign-muted);
+	font-size: 12px;
+}
+
+.reign-stat dd {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 700;
+}
+
+/* Forms and the side by side preview. */
+
+.reign-inline-form {
+	display: inline-block;
+	margin-right: 8px;
+}
+
+.reign-compare {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+@media (max-width: 782px) {
+	.reign-compare {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.reign-compare__side {
+	padding: 12px;
+	border: 1px solid var(--reign-line);
+	border-radius: 6px;
+}
+
+/* A small stand-in for the merchant's checkout, colored from the merchant's own settings. */
+
+.reign-mock {
+	padding: 12px;
+	border-radius: 4px;
+	background: var(--reign-mock-background, #fff);
+	color: var(--reign-mock-text, #1d2327);
+}
+
+.reign-mock__logo {
+	width: auto;
+	height: auto;
+	max-width: 160px;
+	max-height: 40px;
+}
+
+.reign-mock__name {
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.reign-mock__line {
+	display: flex;
+	justify-content: space-between;
+}
+
+.reign-mock__pay {
+	display: block;
+	padding: 10px;
+	border-radius: 4px;
+	background: var(--reign-mock-primary, var(--reign-accent));
+	color: #fff;
+	text-align: center;
+}
+
+.reign-swatch {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	border: 1px solid var(--reign-line);
+	vertical-align: middle;
+}
+
+.reign-finish {
+	color: var(--reign-accent);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.reign-arms {
+	border-collapse: collapse;
+}
+
+.reign-arms th,
+.reign-arms td {
+	padding: 6px 10px;
+	border-bottom: 1px solid var(--reign-line);
+	text-align: left;
+}
+
+/* The notice for a badge just earned. The burst is a dot whose shadows are the eight sparks. */
+
+.reign-celebrate {
+	position: relative;
+	margin: 12px 0;
+	padding: 10px 12px;
+	border-radius: 4px;
+	background: var(--reign-accent-soft);
+}
+
+.reign-celebrate p {
+	margin: 0;
+}
+
+.reign-celebrate__burst {
+	position: absolute;
+	top: 50%;
+	right: 28px;
+	width: 6px;
+	height: 6px;
+	margin-top: -3px;
+	border-radius: 50%;
+	background: var(--reign-accent);
+	box-shadow:
+		0 -18px 0 var(--reign-accent),
+		13px -13px 0 var(--reign-accent),
+		18px 0 0 var(--reign-accent),
+		13px 13px 0 var(--reign-accent),
+		0 18px 0 var(--reign-accent),
+		-13px 13px 0 var(--reign-accent),
+		-18px 0 0 var(--reign-accent),
+		-13px -13px 0 var(--reign-accent);
+	pointer-events: none;
+	animation: reign-burst 900ms ease-out 1 both;
+}
+
+@keyframes reign-burst {
+	from {
+		opacity: 1;
+		transform: scale(0.2);
+	}
+
+	to {
+		opacity: 0;
+		transform: scale(1.6);
+	}
+}
+
+@keyframes reign-fade {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+/* People who ask for less motion get none. This block stays last so it wins over the rules above. */
+
+@media (prefers-reduced-motion: reduce) {
+	.reign-celebrate__burst {
+		animation: none;
+		display: none;
+	}
+
+	.reign-ring__arc {
+		animation: none;
+	}
+}
